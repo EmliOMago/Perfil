@@ -42,7 +42,7 @@ jobs:
           python scripts/compartilhamento.py --url https://emliomago.github.io/Perfil/
 
       - name: Upload do site
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: .
 
